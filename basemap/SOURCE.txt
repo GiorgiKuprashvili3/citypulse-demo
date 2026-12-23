@@ -1,0 +1,2 @@
+Protomaps daily build 20261220.pmtiles, bbox 44.593,41.616,45.021,41.847, zoom 0-15.
+ODbL Produced Work: © OpenStreetMap contributors.
